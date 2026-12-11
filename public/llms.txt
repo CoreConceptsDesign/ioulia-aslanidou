@@ -1,0 +1,25 @@
+# Ioulia Aslanidou Architecture
+
+> Ioulia Aslanidou is an architectural office in Thessaloniki, Greece: architecture, interior design, utilitarian design for bars and restaurants, and yacht design, covering the whole design process from the first concept to the finished project.
+
+## Key pages
+
+- [Home](http://127.0.0.1:5963/): Home page of this concept: the four practices, selected work, yachting, Ioulia's path, client words and contact.
+- [Text version](http://127.0.0.1:5963/for-llms/): Plain HTML mirror of the site with no JavaScript. Every page has a twin at /for-llms/{path}.
+- [Portfolio](https://www.iouliaaslanidou.gr/list-portfolio/): All projects: architectural, commercial, interior and yacht.
+- [What we do](https://www.iouliaaslanidou.gr/what-we-do/): Services: architectural studies, interior design, yacht design, commercial design, product design, 3D rendering and video.
+- [About](https://www.iouliaaslanidou.gr/about-us/): Ioulia Aslanidou's studies and path: AUTH, Portsmouth, Politecnico di Milano, Viareggio, Thessaloniki.
+- [Contact](https://www.iouliaaslanidou.gr/contact-us/): Contact form, phone and email.
+
+## Markdown mirrors
+
+Every content page has a markdown twin: append `.md` to the URL, or request it with `Accept: text/markdown`. Full index: http://127.0.0.1:5963/sitemap.md
+
+- http://127.0.0.1:5963/index.md
+
+## Contact
+
+- General inquiries: info@iouliaaslanidou.gr
+- Phone: +30 2310 279299, +30 6980 715688
+- Based in: Anatolikis Romilias 71, Thessaloniki, Greece
+- Hours: Monday to Friday, 10:00 to 18:00; closed on weekends and holidays
