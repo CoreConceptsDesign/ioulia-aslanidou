@@ -1,0 +1,11 @@
+{
+  "routes": [
+    { "src": "/(.*)", "headers": { "X-Robots-Tag": "noindex" }, "continue": true },
+    { "src": "/llms\\.txt", "headers": { "Content-Type": "text/plain; charset=utf-8" }, "continue": true },
+    { "src": "/(.*)\\.md", "headers": { "Content-Type": "text/markdown; charset=utf-8", "Vary": "Accept" }, "continue": true },
+    { "src": "/for-llms/(.*)", "headers": { "Vary": "Accept" }, "continue": true },
+    { "src": "/(a/?|b/?)?", "headers": { "Link": "</index.md>; rel=\"alternate\"; type=\"text/markdown\"", "Vary": "Accept" }, "continue": true },
+    { "src": "/(a/?|b/?)?", "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "headers": { "Content-Type": "text/markdown; charset=utf-8" }, "dest": "/index.md" }
+  ]
+}
